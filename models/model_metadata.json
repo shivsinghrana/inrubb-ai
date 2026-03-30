@@ -1,0 +1,263 @@
+{
+  "input_features": [
+    "NR",
+    "SBR",
+    "BR",
+    "EPDM",
+    "NBR",
+    "Reclaimed",
+    "Devulcanized",
+    "CB_N330",
+    "CB_N550",
+    "CB_N660",
+    "Silica",
+    "InertFiller",
+    "AromOil",
+    "ParafOil",
+    "NaphOil",
+    "Sulfur",
+    "CBS",
+    "MBTS",
+    "TMTD",
+    "ZnO",
+    "StearicAcid",
+    "PPD6",
+    "Wax",
+    "Resin",
+    "ProcAid",
+    "MixTemp",
+    "MixTime",
+    "CureTemp",
+    "CureTime",
+    "Pressure"
+  ],
+  "engineered_features": [
+    "total_polymer",
+    "total_CB",
+    "total_filler",
+    "total_oil",
+    "total_acc",
+    "S_acc_ratio",
+    "cure_system_index",
+    "filler_oil_ratio",
+    "CB_structure_factor",
+    "NR_fraction",
+    "recycled_fraction",
+    "cure_activation",
+    "crosslink_index",
+    "cure_arrhenius"
+  ],
+  "all_features": [
+    "NR",
+    "SBR",
+    "BR",
+    "EPDM",
+    "NBR",
+    "Reclaimed",
+    "Devulcanized",
+    "CB_N330",
+    "CB_N550",
+    "CB_N660",
+    "Silica",
+    "InertFiller",
+    "AromOil",
+    "ParafOil",
+    "NaphOil",
+    "Sulfur",
+    "CBS",
+    "MBTS",
+    "TMTD",
+    "ZnO",
+    "StearicAcid",
+    "PPD6",
+    "Wax",
+    "Resin",
+    "ProcAid",
+    "MixTemp",
+    "MixTime",
+    "CureTemp",
+    "CureTime",
+    "Pressure",
+    "total_polymer",
+    "total_CB",
+    "total_filler",
+    "total_oil",
+    "total_acc",
+    "S_acc_ratio",
+    "cure_system_index",
+    "filler_oil_ratio",
+    "CB_structure_factor",
+    "NR_fraction",
+    "recycled_fraction",
+    "cure_activation",
+    "crosslink_index",
+    "cure_arrhenius"
+  ],
+  "target_properties": [
+    "tensile_strength_MPa",
+    "elongation_break_pct",
+    "modulus_100_MPa",
+    "modulus_300_MPa",
+    "hardness_shore_A",
+    "density_g_cm3",
+    "abrasion_resistance_mm3",
+    "compression_set_pct",
+    "mooney_viscosity_ML",
+    "scorch_time_Ts2_min",
+    "cure_time_T90_min"
+  ],
+  "property_meta": {
+    "tensile_strength_MPa": {
+      "label": "Tensile Strength",
+      "unit": "MPa",
+      "good": "higher"
+    },
+    "elongation_break_pct": {
+      "label": "Elongation at Break",
+      "unit": "%",
+      "good": "higher"
+    },
+    "modulus_100_MPa": {
+      "label": "Modulus at 100%",
+      "unit": "MPa",
+      "good": "context"
+    },
+    "modulus_300_MPa": {
+      "label": "Modulus at 300%",
+      "unit": "MPa",
+      "good": "context"
+    },
+    "hardness_shore_A": {
+      "label": "Hardness (Shore A)",
+      "unit": "Shore A",
+      "good": "context"
+    },
+    "density_g_cm3": {
+      "label": "Density",
+      "unit": "g/cm\u00b3",
+      "good": "lower"
+    },
+    "abrasion_resistance_mm3": {
+      "label": "Abrasion Resistance",
+      "unit": "mm\u00b3",
+      "good": "lower"
+    },
+    "compression_set_pct": {
+      "label": "Compression Set",
+      "unit": "%",
+      "good": "lower"
+    },
+    "mooney_viscosity_ML": {
+      "label": "Mooney Viscosity",
+      "unit": "ML(1+4)",
+      "good": "context"
+    },
+    "scorch_time_Ts2_min": {
+      "label": "Scorch Time (Ts2)",
+      "unit": "min",
+      "good": "higher"
+    },
+    "cure_time_T90_min": {
+      "label": "Cure Time (T90)",
+      "unit": "min",
+      "good": "context"
+    }
+  },
+  "model_performance": {
+    "random_forest": {
+      "tensile_strength_MPa": {
+        "mae": 2.3768,
+        "r2": 0.7467
+      },
+      "elongation_break_pct": {
+        "mae": 27.4512,
+        "r2": 0.9164
+      },
+      "modulus_100_MPa": {
+        "mae": 0.186,
+        "r2": 0.8373
+      },
+      "modulus_300_MPa": {
+        "mae": 0.7263,
+        "r2": 0.9158
+      },
+      "hardness_shore_A": {
+        "mae": 2.6576,
+        "r2": 0.9172
+      },
+      "density_g_cm3": {
+        "mae": 0.0344,
+        "r2": 0.8842
+      },
+      "abrasion_resistance_mm3": {
+        "mae": 15.2187,
+        "r2": 0.9184
+      },
+      "compression_set_pct": {
+        "mae": 3.2338,
+        "r2": 0.7543
+      },
+      "mooney_viscosity_ML": {
+        "mae": 3.981,
+        "r2": 0.8975
+      },
+      "scorch_time_Ts2_min": {
+        "mae": 1.8434,
+        "r2": 0.197
+      },
+      "cure_time_T90_min": {
+        "mae": 5.2392,
+        "r2": 0.1997
+      }
+    },
+    "xgboost": {
+      "tensile_strength_MPa": {
+        "mae": 1.2502,
+        "r2": 0.928
+      },
+      "elongation_break_pct": {
+        "mae": 22.4231,
+        "r2": 0.9424
+      },
+      "modulus_100_MPa": {
+        "mae": 0.0984,
+        "r2": 0.9545
+      },
+      "modulus_300_MPa": {
+        "mae": 0.4127,
+        "r2": 0.9753
+      },
+      "hardness_shore_A": {
+        "mae": 1.8763,
+        "r2": 0.9586
+      },
+      "density_g_cm3": {
+        "mae": 0.0118,
+        "r2": 0.9853
+      },
+      "abrasion_resistance_mm3": {
+        "mae": 8.7656,
+        "r2": 0.9711
+      },
+      "compression_set_pct": {
+        "mae": 1.8172,
+        "r2": 0.9281
+      },
+      "mooney_viscosity_ML": {
+        "mae": 2.3601,
+        "r2": 0.9628
+      },
+      "scorch_time_Ts2_min": {
+        "mae": 0.2553,
+        "r2": 0.9837
+      },
+      "cure_time_T90_min": {
+        "mae": 0.551,
+        "r2": 0.9906
+      }
+    }
+  },
+  "xgboost_available": true,
+  "n_train": 1602,
+  "n_test": 401
+}

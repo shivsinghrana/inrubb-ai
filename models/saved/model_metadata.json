@@ -1,0 +1,145 @@
+{
+  "input_cols": [
+    "NR",
+    "SBR",
+    "BR",
+    "EPDM",
+    "NBR",
+    "Reclaimed",
+    "Devulcanized",
+    "CB_N330",
+    "CB_N550",
+    "CB_N660",
+    "Silica",
+    "Clay_CaCO3",
+    "Aromatic_Oil",
+    "Paraffinic_Oil",
+    "Naphthenic_Oil",
+    "Sulfur",
+    "CBS",
+    "MBTS",
+    "TMTD",
+    "ZnO",
+    "Stearic_Acid",
+    "Antioxidant_6PPD",
+    "Wax",
+    "Resin",
+    "Processing_Aid",
+    "Mix_Temp",
+    "Mix_Time",
+    "Cure_Temp",
+    "Cure_Time",
+    "Pressure"
+  ],
+  "target_cols": [
+    "Tensile_MPa",
+    "Elongation_pct",
+    "Modulus_100",
+    "Modulus_300",
+    "Hardness_ShoreA",
+    "Density",
+    "Abrasion_mm3",
+    "Compression_Set",
+    "Mooney_Viscosity",
+    "Scorch_T5",
+    "Cure_T90"
+  ],
+  "available_models": [
+    "random_forest",
+    "xgboost"
+  ],
+  "evaluation_metrics": {
+    "random_forest": {
+      "Tensile_MPa": {
+        "mae": 2.167,
+        "r2": 0.815
+      },
+      "Elongation_pct": {
+        "mae": 20.267,
+        "r2": 0.899
+      },
+      "Modulus_100": {
+        "mae": 0.154,
+        "r2": 0.75
+      },
+      "Modulus_300": {
+        "mae": 0.439,
+        "r2": 0.704
+      },
+      "Hardness_ShoreA": {
+        "mae": 2.845,
+        "r2": 0.834
+      },
+      "Density": {
+        "mae": 0.021,
+        "r2": 0.792
+      },
+      "Abrasion_mm3": {
+        "mae": 6.846,
+        "r2": 0.927
+      },
+      "Compression_Set": {
+        "mae": 1.203,
+        "r2": 0.927
+      },
+      "Mooney_Viscosity": {
+        "mae": 3.544,
+        "r2": 0.888
+      },
+      "Scorch_T5": {
+        "mae": 1.148,
+        "r2": 0.872
+      },
+      "Cure_T90": {
+        "mae": 2.709,
+        "r2": 0.894
+      }
+    },
+    "xgboost": {
+      "Tensile_MPa": {
+        "mae": 1.336,
+        "r2": 0.922
+      },
+      "Elongation_pct": {
+        "mae": 15.959,
+        "r2": 0.941
+      },
+      "Modulus_100": {
+        "mae": 0.102,
+        "r2": 0.895
+      },
+      "Modulus_300": {
+        "mae": 0.341,
+        "r2": 0.826
+      },
+      "Hardness_ShoreA": {
+        "mae": 1.967,
+        "r2": 0.922
+      },
+      "Density": {
+        "mae": 0.012,
+        "r2": 0.933
+      },
+      "Abrasion_mm3": {
+        "mae": 5.341,
+        "r2": 0.964
+      },
+      "Compression_Set": {
+        "mae": 1.195,
+        "r2": 0.929
+      },
+      "Mooney_Viscosity": {
+        "mae": 2.618,
+        "r2": 0.938
+      },
+      "Scorch_T5": {
+        "mae": 0.589,
+        "r2": 0.969
+      },
+      "Cure_T90": {
+        "mae": 1.295,
+        "r2": 0.979
+      }
+    }
+  }
+}
